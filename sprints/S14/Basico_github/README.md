@@ -4,6 +4,8 @@
 **Todo se hace desde el navegador.** Al final hay una versión con Git para cuando haya que mover muchas cosas.
 
 > Lo básico (subir un archivo, escribir en GitHub, qué es un *commit*, invitar al equipo) está en [Cómo entregar en GitHub](../../../material/5.%20Como_entregar_en_GitHub.md). Aquí solo está lo que falta: **carpetas, mover, renombrar y borrar**.
+>
+> **Historial, volver atrás, trabajo en equipo y la etiqueta de la entrega:** [Control de versiones](Control_de_versiones.md).
 
 ## Tres reglas antes de tocar nada
 1. **Nada se guarda hasta que pulsáis el botón verde *Commit changes*.**
