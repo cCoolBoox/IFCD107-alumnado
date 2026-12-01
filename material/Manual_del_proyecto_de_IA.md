@@ -825,6 +825,7 @@ Si no tenéis cuatro sprints, **conservad el orden y el peso relativo** de las f
 | Apuntes de la fase 4 (storytelling y defensa) | [`apuntes_storytelling_y_defensa.md`](../sprints/S17/1_Teoria/apuntes/apuntes_storytelling_y_defensa.md) |
 | Plantilla de storytelling y guion de defensa | [`plantilla_storytelling.md`](../sprints/S17/3_Reto/1_Trabajar/plantillas/plantilla_storytelling.md) · [`guion_defensa.md`](../sprints/S17/1_Teoria/actividades/guion_defensa.md) |
 | Entregas de referencia (cómo queda cada fase terminada) | [S14](../sprints/S14/4_Referencia/entrega_de_referencia/README.md) · [S15](../sprints/S15/4_Referencia/entrega_de_referencia/README.md) · [S16](../sprints/S16/4_Referencia/entrega_de_referencia/README.md) · [S17](../sprints/S17/4_Referencia/entrega_de_referencia/README.md) |
+| Fechas de entrega, documentos y carpetas de cada sprint, de un vistazo | [`Entregas_S14_S17.md`](Entregas_S14_S17.md) |
 | Cómo se trabaja un reto y cómo entregar en GitHub | [`4. Como_se_trabaja_un_reto.md`](4.%20Como_se_trabaja_un_reto.md) · [`5. Como_entregar_en_GitHub.md`](5.%20Como_entregar_en_GitHub.md) |
 
 ### D · Glosario mínimo
