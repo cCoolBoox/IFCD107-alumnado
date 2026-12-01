@@ -4,6 +4,10 @@
 > **Detalle de cada fichero** (de dónde sale, qué hacer con él y cómo se evalúa): `sprints/SNN/3_Reto/2_Entregar/entrega_y_rubrica.md`.
 > **Regla de siempre:** lo que no está subido a la hora indicada, no cuenta. **Nunca** se suben claves, contraseñas ni datos personales.
 
+![Infografía de las entregas S14 a S17](img/infografia_entregas_S14_S17.png)
+
+*La imagen resume esta página; abajo, el detalle.*
+
 ---
 
 ## 1 · Fechas

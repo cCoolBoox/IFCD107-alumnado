@@ -336,7 +336,7 @@ Todo lo que usamos tiene un nivel gratuito. **Nunca subas datos personales ni cl
 2. Tras cada sesión, revisa el notebook del laboratorio y vuelve a ejecutarlo tú.
 3. Trabaja el reto con tu equipo desde el primer día del sprint, no el último.
 4. Haz commits a menudo: todos los integrantes deben aparecer en el historial.
-5. Para el proyecto final (S14–S17) y para cualquier proyecto futuro: el [**Manual del proyecto de IA**](material/Manual_del_proyecto_de_IA.md) explica de la idea a la defensa qué hacer en cada fase, y su [infografía](material/img/infografia_manual_proyecto.png) lo resume en una imagen. Fechas de entrega, documentos y carpetas de cada sprint, de un vistazo: [`material/Entregas_S14_S17.md`](material/Entregas_S14_S17.md).
+5. Para el proyecto final (S14–S17) y para cualquier proyecto futuro: el [**Manual del proyecto de IA**](material/Manual_del_proyecto_de_IA.md) explica de la idea a la defensa qué hacer en cada fase, y su [infografía](material/img/infografia_manual_proyecto.png) lo resume en una imagen. Fechas de entrega, documentos y carpetas de cada sprint, de un vistazo: [infografía](material/img/infografia_entregas_S14_S17.png) y [detalle](material/Entregas_S14_S17.md).
 6. Si algo no funciona, abre un *issue* (**Issues → New issue → 🆘 Tengo una duda o un problema**) o pregunta en clase.
 
 *Las soluciones de los retos no se publican; las de los ejercicios de práctica se publican al terminar cada jornada.*
