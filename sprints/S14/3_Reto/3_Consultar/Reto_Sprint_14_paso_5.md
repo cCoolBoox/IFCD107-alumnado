@@ -50,6 +50,24 @@
 
     Con el conjunto de práctica `reservas_turisdata.csv` (sintético) sale `(6000, 18)`, y `pais_origen` tiene 5862 datos de 6000. Con los vuestros saldrán otras cifras: apuntad **filas, columnas, periodo y tipos** (resumen de tres líneas).
 
+    > **Ayuda · `descargar_datos.py`: para que cualquiera obtenga vuestros mismos datos (10 minutos, una sola persona).** En la entrega hay que poder reproducir el trabajo. Si **no subís los datos** al repositorio (por licencia o por tamaño), tiene que haber una forma de recuperarlos:
+    >
+    > - **Hay enlace directo al archivo** (termina en `.csv`, `.zip`…): bastan **tres líneas en el README**: la dirección, la licencia y las filas y columnas que debe tener. No hace falta script.
+    > - **Hay que descargar y preparar** (varios archivos, un zip, un filtrado): escribid `descargar_datos.py`.
+    >
+    > Para escribirlo: copiad [`plantilla_descargar_datos.py`](../1_Trabajar/plantillas/plantilla_descargar_datos.py) (botón **Raw**, como en el paso 4) y creadlo con *Add file → Create new file* como `sprint-14/descargar_datos.py`. Tiene cuatro líneas que cambiar:
+    >
+    > | Línea | Qué poner |
+    > |---|---|
+    > | `URL` | El enlace directo al archivo: **el mismo** que escribisteis en el plan de datos. |
+    > | `DESTINO` | La ruta donde se guarda, siempre dentro de `data/` (esa carpeta no se sube a GitHub). |
+    > | `FILAS` | Filas de datos, sin la cabecera. La da `df.shape` del EDA. |
+    > | `HUELLA` | La huella SHA-256: una cadena de 64 letras y números que cambia si cambia un solo dato. |
+    >
+    > Lo que no sabéis aún son `FILAS` y `HUELLA`. Ejecutad el script una vez con `FILAS = 0` y `HUELLA = ""`: descarga, **os escribe las cifras reales** y se detiene. Comprobad que las filas coinciden con las de vuestro EDA, pegadlas en el script y copiad la misma huella en el apartado de linaje de `plan_datos_licencias.md`. Desde entonces, si alguien baja datos distintos (la fuente ha cambiado), el script **se detiene y no los guarda**.
+    >
+    > Se ejecuta desde la raíz del repositorio con `python sprint-14/descargar_datos.py`. En Colab, en una celda: `!python sprint-14/descargar_datos.py` (después de clonar el repositorio). Un ejemplo ya relleno, con datos reales, está en la [entrega de referencia](../../4_Referencia/entrega_de_referencia/sprint-14/descargar_datos.py).
+
 3. **Nulos y duplicados (20 minutos).** En una celda nueva:
 
     ```python
